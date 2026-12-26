@@ -1,0 +1,436 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		96B79C97045B48A18C67C8B0 /* CamScanProApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B34160A78B7151DBC8091533 /* CamScanProApp.swift */; };
+		46D4AD2B600D63558580D6D3 /* DocumentScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6866B5D8A5DD1361ECBCA932 /* DocumentScannerView.swift */; };
+		8BB86A5AC7FEE44AA31BBC8B /* DrawingCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26BD73C09770764E5A23659A /* DrawingCanvasView.swift */; };
+		F886C9E792AD0CC0B2DAD28F /* ShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 645FDCA5FDBA20F8CFE3B60E /* ShareSheet.swift */; };
+		B555C527991AE9C949C22E20 /* PageAnnotation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BA4375AF83A9C361D35A9F0 /* PageAnnotation.swift */; };
+		68917B40314AC54F31E6FB8F /* ScanFilterType.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD277F8D07F5CA055C110A71 /* ScanFilterType.swift */; };
+		A95A6FA1DD976B4DB4D3741A /* ScannedDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5F6E0FD4C86B8B107785DDA /* ScannedDocument.swift */; };
+		2833E020F012F61AD3A00278 /* ScannedPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E375907F30BBD951E07557 /* ScannedPage.swift */; };
+		00138D37FCFAB925800D4CAB /* PageQuad.swift in Sources */ = {isa = PBXBuildFile; fileRef = 690C4CED86501904CB420CFC /* PageQuad.swift */; };
+		682E1DF2E2D0C605701499A8 /* IDCardComposerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A81346BFEF29F290390D6BA8 /* IDCardComposerService.swift */; };
+		48A69E3CD0A85A39D05B728F /* ImageFilterService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A66F4551EFB3C58D7DDE3B1 /* ImageFilterService.swift */; };
+		095B98C99F156A1DF3EA2BF5 /* ImageStorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BFDBC1FB9770C4C36DFB727 /* ImageStorageService.swift */; };
+		F4571C6F017B05AD930D53E1 /* PhotoImportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E033E74D267AFD00C25984E9 /* PhotoImportService.swift */; };
+		47848DF47A77F097D64E42A2 /* DocumentEnhancer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5ABEA82C910670D36295EF99 /* DocumentEnhancer.swift */; };
+		E17A32E30CA498B89F33523C /* DocumentEdgeDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40497B4A58E0B5A92C4DEA3 /* DocumentEdgeDetector.swift */; };
+		FE61285BDDAE6998D2C58D80 /* PDFExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7132A56BCA867A889C5BD681 /* PDFExportService.swift */; };
+		D32420A6DF48CE4A930E8F45 /* AnnotationOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F07682F162685D96005D303C /* AnnotationOverlayView.swift */; };
+		FC82AF2094FC53E62E437A44 /* SignatureLibrarySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B80275E4DAE90EB630D761A /* SignatureLibrarySheet.swift */; };
+		5ADE0F8FC4BB4A6726DC2EFC /* TextAnnotationSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2724DF230EAB65A06A6DCECF /* TextAnnotationSheet.swift */; };
+		F3E2F5CE68202A57B7EF4E9F /* DocumentDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBC006BA1B8F5FD32333A192 /* DocumentDetailView.swift */; };
+		042E87F0E61FDF8A489B949D /* PageEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 764FF6DC98BD1553DB5BEB31 /* PageEditorView.swift */; };
+		D872FE1AA08C634A9C669E59 /* PageCropView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD09A5341CB45EA341B1A8F3 /* PageCropView.swift */; };
+		F3A444357E1D477E45DCAAB3 /* DocumentCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A3F7FA92A94FD0DCC15B16C /* DocumentCardView.swift */; };
+		7025CFC08386671993C6F6D8 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D0101790978C3955D31EB1E /* RootView.swift */; };
+		7F5915752DA022FBC7D2D589 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2B572F65DE29D384C89D6A5 /* SplashView.swift */; };
+		A2BE8B4AFDB9658A6E40282C /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2828114736CC60CC33DC64FB /* OnboardingView.swift */; };
+		3F0BC5BE5562BE63CFBD6F1D /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C087124A9855A46AF9A98F17 /* HomeView.swift */; };
+		2D1E7EB6209E2CF3A3E7F87A /* IDCardScanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DF01200FD0D07C070B938DD /* IDCardScanView.swift */; };
+		BCDEA934D2501353B4C4CE9F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CFDBAC21689581B04CB7ABB5 /* Assets.xcassets */; };
+		96E721B48CCA1500FDEDF4D1 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C1C7FA64F554E3ACE9300A37 /* LaunchScreen.storyboard */; };
+		6DAA8EBA478E361CF7375B1A /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C4B77179AAD10F04F2372D88 /* PrivacyInfo.xcprivacy */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		E3B7552DF559B45E49B6C612 /* CamScanPro.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CamScanPro.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B34160A78B7151DBC8091533 /* CamScanProApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CamScanProApp.swift; sourceTree = "<group>"; };
+		6866B5D8A5DD1361ECBCA932 /* DocumentScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentScannerView.swift; sourceTree = "<group>"; };
+		26BD73C09770764E5A23659A /* DrawingCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawingCanvasView.swift; sourceTree = "<group>"; };
+		645FDCA5FDBA20F8CFE3B60E /* ShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareSheet.swift; sourceTree = "<group>"; };
+		1BA4375AF83A9C361D35A9F0 /* PageAnnotation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageAnnotation.swift; sourceTree = "<group>"; };
+		AD277F8D07F5CA055C110A71 /* ScanFilterType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanFilterType.swift; sourceTree = "<group>"; };
+		B5F6E0FD4C86B8B107785DDA /* ScannedDocument.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannedDocument.swift; sourceTree = "<group>"; };
+		74E375907F30BBD951E07557 /* ScannedPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannedPage.swift; sourceTree = "<group>"; };
+		690C4CED86501904CB420CFC /* PageQuad.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageQuad.swift; sourceTree = "<group>"; };
+		A81346BFEF29F290390D6BA8 /* IDCardComposerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IDCardComposerService.swift; sourceTree = "<group>"; };
+		1A66F4551EFB3C58D7DDE3B1 /* ImageFilterService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageFilterService.swift; sourceTree = "<group>"; };
+		7BFDBC1FB9770C4C36DFB727 /* ImageStorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageStorageService.swift; sourceTree = "<group>"; };
+		E033E74D267AFD00C25984E9 /* PhotoImportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoImportService.swift; sourceTree = "<group>"; };
+		5ABEA82C910670D36295EF99 /* DocumentEnhancer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentEnhancer.swift; sourceTree = "<group>"; };
+		D40497B4A58E0B5A92C4DEA3 /* DocumentEdgeDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentEdgeDetector.swift; sourceTree = "<group>"; };
+		7132A56BCA867A889C5BD681 /* PDFExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFExportService.swift; sourceTree = "<group>"; };
+		F07682F162685D96005D303C /* AnnotationOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnnotationOverlayView.swift; sourceTree = "<group>"; };
+		6B80275E4DAE90EB630D761A /* SignatureLibrarySheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignatureLibrarySheet.swift; sourceTree = "<group>"; };
+		2724DF230EAB65A06A6DCECF /* TextAnnotationSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextAnnotationSheet.swift; sourceTree = "<group>"; };
+		CBC006BA1B8F5FD32333A192 /* DocumentDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentDetailView.swift; sourceTree = "<group>"; };
+		764FF6DC98BD1553DB5BEB31 /* PageEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageEditorView.swift; sourceTree = "<group>"; };
+		AD09A5341CB45EA341B1A8F3 /* PageCropView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageCropView.swift; sourceTree = "<group>"; };
+		2A3F7FA92A94FD0DCC15B16C /* DocumentCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentCardView.swift; sourceTree = "<group>"; };
+		0D0101790978C3955D31EB1E /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		F2B572F65DE29D384C89D6A5 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		2828114736CC60CC33DC64FB /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		C087124A9855A46AF9A98F17 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		3DF01200FD0D07C070B938DD /* IDCardScanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IDCardScanView.swift; sourceTree = "<group>"; };
+		CFDBAC21689581B04CB7ABB5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C1C7FA64F554E3ACE9300A37 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		C4B77179AAD10F04F2372D88 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		3FB6BD64A997C517BC11CC6E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CA8003021206097066E984FF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		ADCF10F76EBF2A74473E9DC4 = {
+			isa = PBXGroup;
+			children = (
+				8618E8CCA8DEF6097E4EE8EF /* CamScanPro */,
+				5151B46607EBC8890D8DFCC2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5151B46607EBC8890D8DFCC2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E3B7552DF559B45E49B6C612 /* CamScanPro.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8618E8CCA8DEF6097E4EE8EF /* CamScanPro */ = {
+			isa = PBXGroup;
+			children = (
+				1745B707EAEC9E87403F98DB /* App */,
+				1EE39C1C521388181E9DBA1D /* Components */,
+				6E2BC5D0A02E2F41F2FD68D4 /* Models */,
+				055FEA0257039E51E0201F50 /* Services */,
+				F3FD0DF5196EA8428A2137BC /* Views */,
+				CFDBAC21689581B04CB7ABB5 /* Assets.xcassets */,
+				C1C7FA64F554E3ACE9300A37 /* LaunchScreen.storyboard */,
+				C4B77179AAD10F04F2372D88 /* PrivacyInfo.xcprivacy */,
+				3FB6BD64A997C517BC11CC6E /* Info.plist */,
+			);
+			path = CamScanPro;
+			sourceTree = "<group>";
+		};
+		1745B707EAEC9E87403F98DB /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B34160A78B7151DBC8091533 /* CamScanProApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		1EE39C1C521388181E9DBA1D /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				6866B5D8A5DD1361ECBCA932 /* DocumentScannerView.swift */,
+				26BD73C09770764E5A23659A /* DrawingCanvasView.swift */,
+				645FDCA5FDBA20F8CFE3B60E /* ShareSheet.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		6E2BC5D0A02E2F41F2FD68D4 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				1BA4375AF83A9C361D35A9F0 /* PageAnnotation.swift */,
+				AD277F8D07F5CA055C110A71 /* ScanFilterType.swift */,
+				B5F6E0FD4C86B8B107785DDA /* ScannedDocument.swift */,
+				74E375907F30BBD951E07557 /* ScannedPage.swift */,
+				690C4CED86501904CB420CFC /* PageQuad.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		055FEA0257039E51E0201F50 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A81346BFEF29F290390D6BA8 /* IDCardComposerService.swift */,
+				1A66F4551EFB3C58D7DDE3B1 /* ImageFilterService.swift */,
+				7BFDBC1FB9770C4C36DFB727 /* ImageStorageService.swift */,
+				E033E74D267AFD00C25984E9 /* PhotoImportService.swift */,
+				5ABEA82C910670D36295EF99 /* DocumentEnhancer.swift */,
+				D40497B4A58E0B5A92C4DEA3 /* DocumentEdgeDetector.swift */,
+				7132A56BCA867A889C5BD681 /* PDFExportService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		F3FD0DF5196EA8428A2137BC /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				2FDA8D448261B73AD8807C65 /* Annotation */,
+				B37CFD48A4F5AD7EF8B0BD3E /* Document */,
+				23EB841F343168C163153835 /* Home */,
+				6A1178F7E422A0F03C31A906 /* Launch */,
+				B77E12A9AC9E3062CD9EA66C /* IDCard */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		2FDA8D448261B73AD8807C65 /* Annotation */ = {
+			isa = PBXGroup;
+			children = (
+				F07682F162685D96005D303C /* AnnotationOverlayView.swift */,
+				6B80275E4DAE90EB630D761A /* SignatureLibrarySheet.swift */,
+				2724DF230EAB65A06A6DCECF /* TextAnnotationSheet.swift */,
+			);
+			path = Annotation;
+			sourceTree = "<group>";
+		};
+		B37CFD48A4F5AD7EF8B0BD3E /* Document */ = {
+			isa = PBXGroup;
+			children = (
+				CBC006BA1B8F5FD32333A192 /* DocumentDetailView.swift */,
+				764FF6DC98BD1553DB5BEB31 /* PageEditorView.swift */,
+				AD09A5341CB45EA341B1A8F3 /* PageCropView.swift */,
+			);
+			path = Document;
+			sourceTree = "<group>";
+		};
+		6A1178F7E422A0F03C31A906 /* Launch */ = {
+			isa = PBXGroup;
+			children = (
+				0D0101790978C3955D31EB1E /* RootView.swift */,
+				F2B572F65DE29D384C89D6A5 /* SplashView.swift */,
+				2828114736CC60CC33DC64FB /* OnboardingView.swift */,
+			);
+			path = Launch;
+			sourceTree = "<group>";
+		};
+		23EB841F343168C163153835 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				2A3F7FA92A94FD0DCC15B16C /* DocumentCardView.swift */,
+				C087124A9855A46AF9A98F17 /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		B77E12A9AC9E3062CD9EA66C /* IDCard */ = {
+			isa = PBXGroup;
+			children = (
+				3DF01200FD0D07C070B938DD /* IDCardScanView.swift */,
+			);
+			path = IDCard;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		329CB1BF5D50E3EF4568F47A /* CamScanPro */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D28A2B497FA98060CD1B56AC /* Build configuration list for PBXNativeTarget "CamScanPro" */;
+			buildPhases = (
+				28BE49E1E42D704C38EEA420 /* Sources */,
+				CA8003021206097066E984FF /* Frameworks */,
+				E26E44B743A848DED8844ED9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CamScanPro;
+			productName = CamScanPro;
+			productReference = E3B7552DF559B45E49B6C612 /* CamScanPro.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0D0E0D0CB4317AF7BCCCC9C3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+			};
+			buildConfigurationList = 3D29D9F3A882C4202964FB56 /* Build configuration list for PBXProject "CamScanPro" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"zh-Hans",
+				Base,
+			);
+			mainGroup = ADCF10F76EBF2A74473E9DC4;
+			productRefGroup = 5151B46607EBC8890D8DFCC2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				329CB1BF5D50E3EF4568F47A /* CamScanPro */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E26E44B743A848DED8844ED9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BCDEA934D2501353B4C4CE9F /* Assets.xcassets in Resources */,
+				96E721B48CCA1500FDEDF4D1 /* LaunchScreen.storyboard in Resources */,
+				6DAA8EBA478E361CF7375B1A /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		28BE49E1E42D704C38EEA420 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				96B79C97045B48A18C67C8B0 /* CamScanProApp.swift in Sources */,
+				46D4AD2B600D63558580D6D3 /* DocumentScannerView.swift in Sources */,
+				8BB86A5AC7FEE44AA31BBC8B /* DrawingCanvasView.swift in Sources */,
+				F886C9E792AD0CC0B2DAD28F /* ShareSheet.swift in Sources */,
+				B555C527991AE9C949C22E20 /* PageAnnotation.swift in Sources */,
+				68917B40314AC54F31E6FB8F /* ScanFilterType.swift in Sources */,
+				A95A6FA1DD976B4DB4D3741A /* ScannedDocument.swift in Sources */,
+				2833E020F012F61AD3A00278 /* ScannedPage.swift in Sources */,
+				00138D37FCFAB925800D4CAB /* PageQuad.swift in Sources */,
+				682E1DF2E2D0C605701499A8 /* IDCardComposerService.swift in Sources */,
+				48A69E3CD0A85A39D05B728F /* ImageFilterService.swift in Sources */,
+				095B98C99F156A1DF3EA2BF5 /* ImageStorageService.swift in Sources */,
+				F4571C6F017B05AD930D53E1 /* PhotoImportService.swift in Sources */,
+				47848DF47A77F097D64E42A2 /* DocumentEnhancer.swift in Sources */,
+				E17A32E30CA498B89F33523C /* DocumentEdgeDetector.swift in Sources */,
+				FE61285BDDAE6998D2C58D80 /* PDFExportService.swift in Sources */,
+				D32420A6DF48CE4A930E8F45 /* AnnotationOverlayView.swift in Sources */,
+				FC82AF2094FC53E62E437A44 /* SignatureLibrarySheet.swift in Sources */,
+				5ADE0F8FC4BB4A6726DC2EFC /* TextAnnotationSheet.swift in Sources */,
+				F3E2F5CE68202A57B7EF4E9F /* DocumentDetailView.swift in Sources */,
+				042E87F0E61FDF8A489B949D /* PageEditorView.swift in Sources */,
+				D872FE1AA08C634A9C669E59 /* PageCropView.swift in Sources */,
+				F3A444357E1D477E45DCAAB3 /* DocumentCardView.swift in Sources */,
+				7025CFC08386671993C6F6D8 /* RootView.swift in Sources */,
+				7F5915752DA022FBC7D2D589 /* SplashView.swift in Sources */,
+				A2BE8B4AFDB9658A6E40282C /* OnboardingView.swift in Sources */,
+				3F0BC5BE5562BE63CFBD6F1D /* HomeView.swift in Sources */,
+				2D1E7EB6209E2CF3A3E7F87A /* IDCardScanView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		855D4B0C75ECD556474FD8F5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4E74312DBBD620AE1CB5D771 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		112DB64EE5DD2663C7F9CA6C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = B7F85DSU6Z;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CamScanPro/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jokerge.docscanner;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1DD7FB0A527F4C0E67C68D57 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = B7F85DSU6Z;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CamScanPro/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jokerge.docscanner;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3D29D9F3A882C4202964FB56 /* Build configuration list for PBXProject "CamScanPro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				855D4B0C75ECD556474FD8F5 /* Debug */,
+				4E74312DBBD620AE1CB5D771 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D28A2B497FA98060CD1B56AC /* Build configuration list for PBXNativeTarget "CamScanPro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				112DB64EE5DD2663C7F9CA6C /* Debug */,
+				1DD7FB0A527F4C0E67C68D57 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0D0E0D0CB4317AF7BCCCC9C3 /* Project object */;
+}
